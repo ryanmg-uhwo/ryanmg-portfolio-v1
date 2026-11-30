@@ -144,7 +144,7 @@ header {
     padding-top: 3em;
 }
 
-.hero h3 {
+/* .hero h3 {
     width: 19em;
 }
 
@@ -152,13 +152,13 @@ header {
     .hero h3 {
         width: 35em;
     }
-}
+} */
 
 .epcot h2 {
     /* font-size: 2em;
     padding-top: 6em; */
     font-size: 3.25em;
-    padding-top: 5em;
+    padding-top: 6em;
     color: aqua;
 }
 
@@ -277,6 +277,13 @@ header {
     .projectdetails-process p {
         width: 35em;
     }
+}
+
+.work-process img {
+    object-fit: fill;
+    max-width: 100%;
+    max-height: 100%;
+    /* height: auto; */
 }
 
 .card {
@@ -445,6 +452,10 @@ img {
 
 .pTop {
     padding-top: 1em;
+}
+
+.mTop {
+    margin-top: 1em;
 }
 
 .hero {
@@ -665,4 +676,9 @@ svg {
         padding: 5em 0 0 0;
 
     }
+}
+
+img.card-big.white-bg {
+    background-color: white;
+    border: 3x solid green;
 }
